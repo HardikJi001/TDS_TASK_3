@@ -255,7 +255,7 @@ a.metric("Resulting final average", f"{what_if_avg:.1f}")
 b.metric("Category", get_category(what_if_avg))
 
 
-st.header("ℹ️ Data, features and reliability")
+st.header("ℹ️ Data Understanding and Logic(By HArdik)")
 st.markdown(f"""
 - **Why synthetic data?** I only have 2 real scores, which is too little to train a model.
   So I made {n_students} fake students. Each has a hidden skill, and every round's score
