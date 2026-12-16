@@ -16,7 +16,7 @@ from sklearn.tree import DecisionTreeClassifier, DecisionTreeRegressor
 
 NAME = "Hardik"
 R1, R2 = 100, 100
-MY_R3_PREDICTION = 90
+MY_R3_PREDICTION = 100
 
 
 LABELS = ["Low", "Average", "High"]
